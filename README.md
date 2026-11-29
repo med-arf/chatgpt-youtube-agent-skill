@@ -58,3 +58,11 @@ Six dependency-free Python scripts, no packages to install: `hookscore.py`, `tit
 `deadair.py`, `chapters.py`, `retention.py`, `swipe.py`.
 
 MIT.
+
+## Channel-specific strategy
+
+A channel strategy template is available at `templates/channel-strategy.md`. Copy it to
+`~/.codex/youtube/channel-strategy.md` for a local install. It contains the verified baseline and
+editorial guidance for the channel **روتيني المفضل**. Keep analytics dates attached to all figures;
+refresh them before making current-performance claims. The separate `voice.md` still requires
+creator-provided samples and must not be guessed.
