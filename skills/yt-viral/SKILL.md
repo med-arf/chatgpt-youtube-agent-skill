@@ -7,6 +7,13 @@ description: >-
   blow up", competitor research, or a swipe file.
 ---
 
+## Channel context
+
+Before producing channel-specific recommendations, also read `~/.codex/youtube/channel-strategy.md`
+if it exists. Apply its content pillars, dated analytics baseline and format strategy. Treat the
+figures as historical snapshots and refresh analytics before describing current performance.
+If the file is absent, do not assume this particular channel profile applies.
+
 # yt-viral
 
 Raw view counts rank channel size, not ideas. This ranks by **multiple over each channel's own
