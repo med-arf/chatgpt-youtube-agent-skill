@@ -66,3 +66,11 @@ A channel strategy template is available at `templates/channel-strategy.md`. Cop
 editorial guidance for the channel **روتيني المفضل**. Keep analytics dates attached to all figures;
 refresh them before making current-performance claims. The separate `voice.md` still requires
 creator-provided samples and must not be guessed.
+
+### Voice profile for روتيني المفضل
+
+A voice profile inferred from three creator-provided transcripts is available at
+`templates/voice-rotini-almofadal.md`. For this channel, copy it to
+`~/.codex/youtube/voice.md`. It captures the demonstrated Algerian Darija register,
+audience address, pacing and content style while keeping prices, recipe details and personal
+claims grounded in creator-provided information. Update it when the creator supplies new samples.
