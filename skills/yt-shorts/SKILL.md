@@ -6,6 +6,13 @@ description: >-
   "clip this", "repurpose this video", "what should I clip".
 ---
 
+## Channel context
+
+Before producing channel-specific recommendations, also read `~/.codex/youtube/channel-strategy.md`
+if it exists. Apply its content pillars, dated analytics baseline and format strategy. Treat the
+figures as historical snapshots and refresh analytics before describing current performance.
+If the file is absent, do not assume this particular channel profile applies.
+
 # yt-shorts
 
 A Short cut out of a long video is not a clip of the best moment. It is a moment that **survives
