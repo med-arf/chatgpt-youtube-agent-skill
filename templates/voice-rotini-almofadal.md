@@ -45,3 +45,13 @@ Use this profile when drafting spoken scripts, hooks, voiceovers, captions and c
 - Give the opening hook first, then a complete, recordable script organized by scene or beat.
 - Add concise [على الشاشة] / [لقطة] notes separately from spoken dialogue so they are not accidentally read aloud.
 - Keep the creator's warm, spontaneous personality; improve clarity and pacing without erasing her voice.
+
+
+## Nika text-to-speech performance profile
+This is a separate voice-performance layer, not the channel's writing dialect.
+- Target voice: young adult Algerian female, approximately 24, warm, friendly, youthful and energetic.
+- Requested performance/accent: Annabi / eastern Algerian coastal intonation, with crisp articulation and natural lively pacing.
+- Apply the requested local Qaf/Ga-like realization only where natural for Nika's voice and the word; keep T crisp.
+- Nika may sound Annabi, but the written script must retain the creator's own dialect and vocabulary.
+- Do not force Annabi words such as وقتاه، هكا، بزاف، راكي into the script unless they already fit the creator's wording or the creator asks for them.
+- Do not assume the creator herself is from Annaba.
