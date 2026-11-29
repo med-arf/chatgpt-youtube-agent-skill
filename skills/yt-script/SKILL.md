@@ -19,6 +19,13 @@ python3 hookscore.py hooks.txt              # rank your hook options
 python3 hookscore.py --hook "one line"      # score a single one
 ```
 
+## Channel context
+
+Before producing channel-specific recommendations, also read `~/.codex/youtube/channel-strategy.md`
+if it exists. Apply its content pillars, dated analytics baseline and format strategy. Treat the
+figures as historical snapshots and refresh analytics before describing current performance.
+If the file is absent, do not assume this particular channel profile applies.
+
 ## Before you write
 
 1. Read `~/.codex/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
