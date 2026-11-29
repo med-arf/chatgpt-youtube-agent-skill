@@ -12,6 +12,13 @@ description: >-
 A plan that does not fit the week is a list of regrets. Ask two questions before writing anything:
 **how many hours do you actually have**, and **what is already half-made**.
 
+## Channel context
+
+Before producing channel-specific recommendations, also read `~/.codex/youtube/channel-strategy.md`
+if it exists. Apply its content pillars, dated analytics baseline and format strategy. Treat the
+figures as historical snapshots and refresh analytics before describing current performance.
+If the file is absent, do not assume this particular channel profile applies.
+
 ## Before you write
 
 1. Read `~/.codex/youtube/voice.md` if it exists. That is the user's voice profile: how they talk
