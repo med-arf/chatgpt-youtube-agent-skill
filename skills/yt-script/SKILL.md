@@ -64,14 +64,16 @@ click the title promised, open a question the viewer cannot close, and prove the
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
 
-
 ## Audio transcription and transcript review workflow
 
-For audio or video containing speech, follow `templates/transcription-workflow.md`.
-- First verify that a real speech-to-text tool/provider is available in this environment.
-- If no transcription capability is configured, say so plainly and request a transcript or provider setup. Never claim to have listened to or transcribed inaccessible media.
-- If a transcript is supplied, correct clear transcription errors while preserving the creator's dialect and meaning.
-- Always show the complete corrected transcript and list uncertain words separately.
-- Wait for the creator's explicit approval before producing a TTS-ready version. Re-show edited transcripts for approval.
-- After approval, return a separate Nika-ready version with selective diacritics, natural punctuation and pauses, and TTS-friendly number/price wording.
+For recordings containing speech, use **Descript** as the designated transcription service and follow
+`templates/transcription-workflow.md`.
+- Use the connected Descript transcription tool for the supplied recording; do not claim transcription if the tool cannot access or process it.
+- Export timestamps/timecodes and preserve segment alignment whenever Descript supplies them.
+- Record the original recording duration when available.
+- Correct the transcript while preserving the creator's dialect, meaning and order; show the complete corrected transcript and uncertain words separately.
+- Wait for the creator's explicit approval before producing a TTS-ready version.
+- After approval, prepare a separate Nika-ready version with selective diacritics, natural punctuation and pauses.
+- Preserve source timing: use the original duration and segment timecodes to target a spoken duration close to the source, passage by passage. Do not add or remove wording to force a match. If exact duration cannot be guaranteed, say so.
 - Keep the channel's dialect. Nika's Annabi accent is a voice-performance choice, not permission to rewrite the creator's words into Annabi dialect.
+- If the user supplies text only, correct it directly; do not invent source timestamps or duration.
