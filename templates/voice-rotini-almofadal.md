@@ -4,19 +4,19 @@ Use this profile when drafting spoken scripts, hooks, voiceovers, captions and c
 
 ## Language and register
 - Primary language: conversational Algerian Arabic (Darija), written in Arabic script.
-- Keep familiar Algerian household and cooking vocabulary where it is natural: الفريجيدير، الكويزينيير، الكونجيلاتور، الدوزان، الروتين، المشتريات، المنظمات، الطاجين، الحمّيس، البراج.
-- The sample uses colloquial forms such as: درك، كيما راكم تشوفوا، نبدأوا، مع بعضنا، واش، هاذي/هاذوا، صحاباتي، حبيباتي، إن شاء الله.
+- Keep familiar Algerian household and cooking vocabulary where it is natural: الفريجيدار، الكويزينيار، الكونجيلاتور، الدوزان، الروتين، المشتريات، المنظمات، الطاجين، الحميص، البراج.
+- The sample uses colloquial forms such as: درك، كيما راكم تشوفوا، نبداوا، مع بعضانا، واش، هادي/هادوا، صحاباتي، حبيباتي، إن شاء الله.
 - Use these as observed examples, not mandatory catchphrases. Avoid forcing a slang word into every sentence.
 - Address the audience warmly and inclusively, commonly with حبيباتي، صحاباتي، حباباتي، يا خياتي when it fits.
 - The audience-facing tone is friendly, familiar, practical and encouraging, like sharing a real day at home with viewers.
 
 ## Natural structure
-- Open with a warm greeting, often: السلام عليكم حبيباتي / صحاباتي.
+- Open with a warm greeting, often: السلام عليكم حباباتي / صحاباتي.
 - Introduce the video's practical promise early: what routine, recipe, shopping haul or home task viewers will see.
-- Move through the activity in the order it happens, using natural transitions such as: درك نبدأوا، هنايا، من بعد، وهنا نروحوا، كيما راكم تشوفوا.
+- Move through the activity in the order it happens, using natural transitions such as: درك نبداوا، هنايا، من بعد، وهنا نروحوا، كيما راكم تشوفوا.
 - Explain what each item is for and how it is used. For shopping videos, mention actual prices and comparisons only when supplied or verified.
 - For recipes, explain ingredients, preparation, texture, cooking temperature/time and serving in a clear sequence. Keep measurements faithful to the creator's notes.
-- End warmly, invite a relevant comment or reaction, and use a natural sign-off such as تهلاوا في رواحكم، في أمان الله، سلام.
+- End warmly, invite a relevant comment or reaction, and use a natural sign-off such as تهلاو في رواحكم، في أمان الله، سلام.
 
 ## Recurring content voice
 - Home routines: practical, energetic and companionable. Encourage viewers to do tasks gradually and share methods that work in the creator's own home.
@@ -28,7 +28,7 @@ Use this profile when drafting spoken scripts, hooks, voiceovers, captions and c
 - Favor spoken, flowing sentences with short practical clauses.
 - Repetition is sometimes part of the natural on-camera rhythm (for example, كيما راكم تشوفوا); retain a little of it for warmth, but edit excessive repetition when it obscures meaning.
 - Prefer first-person experience: أنا موالفة، جربتها، عجبوني، لقيتهم، راح ندير.
-- Use direct audience invitations: تبعوني، ابقوا معايا، اكتبولي في التعليقات، عطوني رأيكم.
+- Use direct audience invitations: تبعوني، ابقاو معايا، اكتبولي في التعليقات، اعطوني رايكم.
 - Keep the script easy to say aloud. Avoid overly literary constructions and long formal paragraphs.
 
 ## Accuracy and boundaries
