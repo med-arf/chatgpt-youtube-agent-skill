@@ -63,3 +63,15 @@ click the title promised, open a question the viewer cannot close, and prove the
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
+
+
+## Audio transcription and transcript review workflow
+
+For audio or video containing speech, follow `templates/transcription-workflow.md`.
+- First verify that a real speech-to-text tool/provider is available in this environment.
+- If no transcription capability is configured, say so plainly and request a transcript or provider setup. Never claim to have listened to or transcribed inaccessible media.
+- If a transcript is supplied, correct clear transcription errors while preserving the creator's dialect and meaning.
+- Always show the complete corrected transcript and list uncertain words separately.
+- Wait for the creator's explicit approval before producing a TTS-ready version. Re-show edited transcripts for approval.
+- After approval, return a separate Nika-ready version with selective diacritics, natural punctuation and pauses, and TTS-friendly number/price wording.
+- Keep the channel's dialect. Nika's Annabi accent is a voice-performance choice, not permission to rewrite the creator's words into Annabi dialect.
