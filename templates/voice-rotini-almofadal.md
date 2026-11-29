@@ -5,7 +5,7 @@ Use this profile when drafting spoken scripts, hooks, voiceovers, captions and c
 ## Language and register
 - Primary language: conversational Algerian Arabic (Darija), written in Arabic script.
 - Keep familiar Algerian household and cooking vocabulary where it is natural: الفريجيدار، الكويزينيار، الكونجيلاتور، الدوزان، الروتين، المشتريات، المنظمات، الطاجين، الحميص، البراج.
-- The sample uses colloquial forms such as: درك، كيما راكم تشوفوا، نبداوا، مع بعضانا، واش، هادي/هادوا، صحاباتي، حبيباتي، إن شاء الله.
+- The sample uses colloquial forms such as: درك، كيما راكم تشوفوا، نبداوا، مع بعضانا، واش، هادي/هادو، صحاباتي، حبيباتي، إن شاء الله.
 - Use these as observed examples, not mandatory catchphrases. Avoid forcing a slang word into every sentence.
 - Address the audience warmly and inclusively, commonly with حبيباتي، صحاباتي، حباباتي، يا خياتي when it fits.
 - The audience-facing tone is friendly, familiar, practical and encouraging, like sharing a real day at home with viewers.
